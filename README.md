@@ -86,3 +86,4 @@ This project demonstrates the power of **Machine Learning in Retail Analytics**,
 
 👉 [Click Here to View Repository](https://https://github.com/SayyedMohsin/Integrated-Retail-Analytics-for-Store-Optimization)  
 
+"# Integrated-Retail-Analytics-for-Store-Optimization" 
