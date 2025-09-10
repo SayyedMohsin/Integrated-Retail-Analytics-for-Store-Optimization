@@ -1,0 +1,17 @@
+# Ignore checkpoints
+.ipynb_checkpoints/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Ignore data backups
+*.zip
+*.rar
+*.tar
+*.tar.gz
+
+# Ignore model files except final
+*.pkl
+!models/best_lightgbm_model.pkl
